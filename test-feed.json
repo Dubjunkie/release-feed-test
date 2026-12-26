@@ -1,6 +1,6 @@
 {
   "format": "release-feed-test-v1",
-  "version": 1,
+  "version": 2,
   "asOf": "2026-12-26",
   "notice": "Fictional sample only. Not an actual release announcement.",
   "releases": [
@@ -12,6 +12,15 @@
       "status": "Fictional announcement",
       "provider": "Example service",
       "date": "2027-01-15"
+    },
+    {
+      "id": "sample-002",
+      "title": "Sample Anime B",
+      "season": "Season 2",
+      "type": "English dub",
+      "status": "Fictional announcement",
+      "provider": "Example service",
+      "date": "2027-02-05"
     }
   ]
 }
