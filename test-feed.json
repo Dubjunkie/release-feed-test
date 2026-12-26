@@ -1,0 +1,17 @@
+{
+  "format": "release-feed-test-v1",
+  "version": 1,
+  "asOf": "2026-12-26",
+  "notice": "Fictional sample only. Not an actual release announcement.",
+  "releases": [
+    {
+      "id": "sample-001",
+      "title": "Sample Anime A",
+      "season": "Season 1",
+      "type": "English dub",
+      "status": "Fictional announcement",
+      "provider": "Example service",
+      "date": "2027-01-15"
+    }
+  ]
+}
