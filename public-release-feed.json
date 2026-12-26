@@ -1,11 +1,235 @@
 {
   "format": "dubjunkie-public-releases-v1",
-  "version": 1,
+  "version": 2,
   "asOf": "2026-12-26",
   "region": "US",
   "notice": "Public release metadata only; no personal records.",
-  "dubEvents": [],
-  "subtitleEvents": [],
-  "news": [],
-  "releases": []
+  "dubEvents": [
+    {
+      "id": "hd-urusei-premiere",
+      "title": "Urusei Yatsura — Season 3 (provider numbering)",
+      "provider": "HIDIVE",
+      "date": "2026-12-23",
+      "timeET": "12:00",
+      "status": "announced",
+      "release": "English dub premiere",
+      "malId": "",
+      "sources": [
+        "https://news.hidive.com/2026/12/17/hidive-reveals-the-urusei-yatsura-season-3-english-dub-cast-list",
+        "https://news.hidive.com/2026/12/1/heres-the-anime-coming-to-and-leaving-hidive-in-december-2026"
+      ],
+      "notes": "Official announcement specifies December 23 at noon Eastern and weekly release. Exact MAL installment unresolved; current playback not independently checked.",
+      "access": "Subscription service; account access not tested",
+      "watchUrl": "",
+      "rating": "",
+      "checked": "2026-12-26",
+      "audio": "English"
+    }
+  ],
+  "subtitleEvents": [
+    {
+      "id": "sub-yumeiro-patissiere-complete-sd-bd-2027-02-23",
+      "title": "Yumeiro Pâtissière — Complete Collection SD",
+      "provider": "Sentai Filmworks",
+      "date": "2027-02-23",
+      "timeET": "",
+      "release": "SD Blu-ray · 63 episodes · $32.99 listed",
+      "kind": "physical",
+      "status": "confirmed",
+      "note": "Sentai's exact UPC 816726028279 listing specifies Japanese audio with English subtitles; episodes 1–50 and SP Professional episodes 1–13. Public listing shows preorder at $32.99, retail $49.98. Checkout not tested; no English audio listed for this edition.",
+      "watchUrl": "https://www.sentaifilmworks.com/collections/pre-order/products/816726028279-yumeiro-patissiere-complete-collection-sd-blu-ray",
+      "sources": [
+        "https://www.sentaifilmworks.com/collections/pre-order/products/816726028279-yumeiro-patissiere-complete-collection-sd-blu-ray",
+        "https://normanicgrav.co.uk/us-anime-schedule/"
+      ],
+      "checked": "2026-12-26",
+      "dubDate": ""
+    }
+  ],
+  "news": [
+    {
+      "id": "hidive-urusei-s3",
+      "title": "Urusei Yatsura — Season 3 English dub",
+      "provider": "HIDIVE",
+      "kind": "Cast",
+      "published": "2026-12-17",
+      "summary": "HIDIVE published its English cast announcement and official weekly dub schedule, beginning December 23 at noon Eastern. Season numbering follows HIDIVE; playback and exact MAL mapping not verified.",
+      "release": "Premiere announced: December 23, 12:00 PM Eastern",
+      "malId": "",
+      "rating": "",
+      "sourceName": "HIDIVE News",
+      "url": "https://news.hidive.com/2026/12/17/hidive-reveals-the-urusei-yatsura-season-3-english-dub-cast-list",
+      "uncut": false,
+      "adult": false
+    }
+  ],
+  "releases": [
+    {
+      "id": "spy-family-s1",
+      "title": "SPY x FAMILY — Season 1",
+      "date": "2027-03-03",
+      "format": "Blu-ray SteelBook",
+      "steel": true,
+      "edition": "SteelBook",
+      "publisher": "Crunchyroll",
+      "source": "https://www.crunchyroll.com/store/products/spy-x-family-season-1-blu-ray-steelbook/704400112348",
+      "upc": "704400112348",
+      "audio": "English",
+      "dateNote": "English/Japanese audio; episodes 1–25. Crunchyroll's indexed product listing gives March 3; The Normanic Vault and Anime Corner Store list March 2. Expected dates may change.",
+      "referenceCalendar": "https://normanicgrav.co.uk/us-anime-schedule/",
+      "priceSnapshots": [
+        {
+          "seller": "Robert's Anime Corner Store",
+          "price": 63.87,
+          "checked": "2026-12-26",
+          "currency": "USD",
+          "availability": "Listed for preorder; exact UPC",
+          "kind": "Public retailer listing",
+          "url": "https://www.animecornerstore.com/spyxfamily.html",
+          "note": "Public listing retrieved on check date; checkout not tested."
+        }
+      ],
+      "retailerChecks": [
+        {
+          "seller": "Crunchyroll Store",
+          "checked": "2026-12-26",
+          "status": "Indexed preorder; direct product details unavailable",
+          "url": "https://www.crunchyroll.com/store/products/spy-x-family-season-1-blu-ray-steelbook/704400112348",
+          "note": "Indexed price $63.98; not independently reverified in live store. Stock and personal discounts unverified."
+        },
+        {
+          "seller": "Robert's Anime Corner Store",
+          "checked": "2026-12-26",
+          "status": "Exact UPC listed for preorder",
+          "url": "https://www.animecornerstore.com/spyxfamily.html"
+        }
+      ]
+    },
+    {
+      "id": "hells-paradise-s1-steelbook",
+      "title": "Hell's Paradise — Season 1",
+      "date": "2027-03-03",
+      "format": "Blu-ray SteelBook",
+      "steel": true,
+      "edition": "SteelBook",
+      "publisher": "Crunchyroll",
+      "source": "https://www.crunchyroll.com/store/products/hell-s-paradise-season-1-blu-ray-steelbook/704400112362",
+      "upc": "704400112362",
+      "audio": "English",
+      "dateNote": "English/Japanese audio; Crunchyroll lists episodes 1–13. Crunchyroll's indexed product listing gives March 3; The Normanic Vault list March 2. Expected dates may change.",
+      "referenceCalendar": "https://normanicgrav.co.uk/us-anime-schedule/",
+      "priceSnapshots": [],
+      "retailerChecks": [
+        {
+          "seller": "Crunchyroll Store",
+          "checked": "2026-12-26",
+          "status": "Indexed preorder; direct product details unavailable",
+          "url": "https://www.crunchyroll.com/store/products/hell-s-paradise-season-1-blu-ray-steelbook/704400112362",
+          "note": "Indexed price $59.98; not independently reverified in live store. Stock and personal discounts unverified."
+        }
+      ]
+    },
+    {
+      "id": "kaiju-no-8-s2",
+      "title": "Kaiju No. 8 — Season 2",
+      "date": "2027-03-03",
+      "format": "Blu-ray",
+      "steel": false,
+      "edition": "Standard edition",
+      "publisher": "Crunchyroll",
+      "source": "https://www.crunchyroll.com/store/products/kaiju-no-8-season-2-blu-ray/704400111983",
+      "upc": "704400111983",
+      "audio": "English",
+      "dateNote": "English/Japanese audio; standard edition. Crunchyroll's indexed product listing gives March 3; The Normanic Vault list March 2. Expected dates may change.",
+      "referenceCalendar": "https://normanicgrav.co.uk/us-anime-schedule/",
+      "priceSnapshots": [],
+      "retailerChecks": [
+        {
+          "seller": "Crunchyroll Store",
+          "checked": "2026-12-26",
+          "status": "Indexed preorder; direct product details unavailable",
+          "url": "https://www.crunchyroll.com/store/products/kaiju-no-8-season-2-blu-ray/704400111983",
+          "note": "Indexed price $55.98; not independently reverified in live store. Stock and personal discounts unverified."
+        }
+      ]
+    },
+    {
+      "id": "my-status-assassin-s1",
+      "title": "My Status as an Assassin Obviously Exceeds the Hero’s",
+      "date": "2027-03-03",
+      "format": "Blu-ray",
+      "steel": false,
+      "edition": "Complete season",
+      "publisher": "Crunchyroll",
+      "source": "https://www.crunchyroll.com/store/products/my-status-as-an-assassin-obviously-exceeds-the-hero-s-the-complete-season-blu-ray/704400112287",
+      "upc": "704400112287",
+      "audio": "English",
+      "dateNote": "English/Japanese audio; episodes 1–12. Crunchyroll's indexed product listing gives March 3; The Normanic Vault and Anime Corner Store list March 2. Expected dates may change.",
+      "referenceCalendar": "https://normanicgrav.co.uk/us-anime-schedule/",
+      "priceSnapshots": [
+        {
+          "seller": "Robert's Anime Corner Store",
+          "price": 59.87,
+          "checked": "2026-12-26",
+          "currency": "USD",
+          "availability": "Listed for preorder; exact UPC",
+          "kind": "Public retailer listing",
+          "url": "https://www.animecornerstore.com/mystasasobex13.html",
+          "note": "Public listing retrieved on check date; checkout not tested."
+        }
+      ],
+      "retailerChecks": [
+        {
+          "seller": "Crunchyroll Store",
+          "checked": "2026-12-26",
+          "status": "Indexed preorder; direct product details unavailable",
+          "url": "https://www.crunchyroll.com/store/products/my-status-as-an-assassin-obviously-exceeds-the-hero-s-the-complete-season-blu-ray/704400112287",
+          "note": "Indexed price $59.98; not independently reverified in live store. Stock and personal discounts unverified."
+        },
+        {
+          "seller": "Robert's Anime Corner Store",
+          "checked": "2026-12-26",
+          "status": "Exact UPC listed for preorder",
+          "url": "https://www.animecornerstore.com/mystasasobex13.html"
+        }
+      ]
+    },
+    {
+      "id": "ninja-scroll-4k-steelbook",
+      "title": "Ninja Scroll",
+      "date": "2027-03-23",
+      "format": "4K UHD + Blu-ray SteelBook",
+      "steel": true,
+      "edition": "Limited edition SteelBook with slipcover and booklet",
+      "publisher": "Sentai Filmworks",
+      "source": "https://www.sentaifilmworks.com/collections/limited-edition/products/816726020280-ninja-scroll-limited-edition-steelbook-4k-blu-ray",
+      "upc": "816726020280",
+      "audio": "English",
+      "dateNote": "94-minute theatrical version; English and Japanese audio; product detail shows currently unavailable despite preorder language.",
+      "listPrice": 84.98,
+      "listPriceLabel": "Listed retail price",
+      "listPriceSource": "https://www.sentaifilmworks.com/collections/limited-edition/products/816726020280-ninja-scroll-limited-edition-steelbook-4k-blu-ray",
+      "priceSnapshots": [
+        {
+          "seller": "Sentai",
+          "price": 55.99,
+          "checked": "2026-12-26",
+          "currency": "USD",
+          "availability": "Currently unavailable in public product detail",
+          "kind": "Listed public price",
+          "url": "https://www.sentaifilmworks.com/collections/limited-edition/products/816726020280-ninja-scroll-limited-edition-steelbook-4k-blu-ray",
+          "note": "Displayed price; not a verified purchasable offer."
+        }
+      ],
+      "retailerChecks": [
+        {
+          "seller": "Sentai",
+          "checked": "2026-12-26",
+          "status": "Currently unavailable; listing mentions limited preorder",
+          "url": "https://www.sentaifilmworks.com/collections/limited-edition/products/816726020280-ninja-scroll-limited-edition-steelbook-4k-blu-ray"
+        }
+      ],
+      "referenceCalendar": "https://normanicgrav.co.uk/us-anime-schedule/"
+    }
+  ]
 }
