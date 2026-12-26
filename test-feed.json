@@ -1,6 +1,6 @@
 {
   "format": "release-feed-test-v1",
-  "version": 2,
+  "version": 3,
   "asOf": "2026-12-26",
   "notice": "Fictional sample only. Not an actual release announcement.",
   "releases": [
@@ -21,6 +21,15 @@
       "status": "Fictional announcement",
       "provider": "Example service",
       "date": "2027-02-05"
+    },
+    {
+      "id": "sample-003",
+      "title": "Sample Anime C",
+      "season": "Season 1",
+      "type": "English dub",
+      "status": "Fictional announcement",
+      "provider": "Example service",
+      "date": "2027-03-10"
     }
   ]
 }
